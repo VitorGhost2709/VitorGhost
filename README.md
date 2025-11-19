@@ -12,7 +12,7 @@
    <h2 align="center" >⚙️ Códigos, caos e carisma robótico.</h2>
    
 <div align="center">
-  <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fcastorbot.com%2Frobotica-e-inteligencia-artificial%2F&psig=AOvVaw2-16VQq8Rx4nKw4ige0k-6&ust=1763676850886000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCOiYqLGe_5ADFQAAAAAdAAAAABAX" height="200"/>
+  <img src="[https://www.google.com/url?sa=i&url=https%3A%2F%2Fcastorbot.com%2Frobotica-e-inteligencia-artificial%2F&psig=AOvVaw2-16VQq8Rx4nKw4ige0k-6&ust=1763676850886000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCOiYqLGe_5ADFQAAAAAdAAAAABAX](https://castorbot.com/wp-content/uploads/2025/03/robotica-e-inteligencia-artificial-mas-informacion-en-castorbotcom.jpg)" height="200"/>
 </div>
 
 <h2 align="center" >⚒️ Linguagens-Frameworks-Ferramentas ⚒️</h2>
